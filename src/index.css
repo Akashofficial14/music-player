@@ -1,0 +1,41 @@
+@import "tailwindcss";
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    background-color: rgb(44, 9, 2);
+}
+.right{
+    padding: 20px 45px;
+    background-color: rgb(44, 9, 2);
+}
+.left{
+     padding: 20px 30px;
+     background-color: rgb(44, 9, 2);
+}
+.left h1{
+    margin-bottom: 30px;
+}
+.player h3{
+    padding: 10px;
+    border: 3px solid black;
+}
+.player .play{
+    background-color: white;
+    color: black;
+}
+.song{
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: crimson;
+}
+.songContainer{
+padding: 10px;
+background-color:rgb(31, 7, 1);
+}

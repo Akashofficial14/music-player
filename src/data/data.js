@@ -1,0 +1,58 @@
+export const songs=[
+    {
+        id:0,
+        song:"Pehle Bhi Main",
+        url:"public/songs/Pehle Bhi Main.mp3",
+        image:"public/images/animal.jpg",
+        duration:"4:10",
+    },
+    {
+        id:1,
+        song:"Barbaad",
+        url:"public/songs/Barbaad (PenduJatt.Com.Se).mp3",
+        image:"public/images/dhun.webp",
+        duration:"5:34",
+    },
+    {
+        id:2,
+        song:"Zamana Lage",
+        url:"public/songs/Zamaana Lage (PenduJatt.Com.Se).mp3",
+        image:"public/images/zamaana-lage-from-metro-in-dino-pritam.webp",
+        duration:"2:44",
+    },
+     {
+        id:3,
+        song:"Winning Speech",
+        url:"public/songs/Winning Speech - Karan Aujla.mp3",
+        image:"public/images/winning-speech-karan-aujla.webp",
+        duration:"3:39",
+    }, 
+     {
+        id:0,
+        song:"Pehle Bhi Main",
+        url:"public/songs/Pehle Bhi Main.mp3",
+        image:"public/images/animal.jpg",
+        duration:"4:10",
+    },
+    {
+        id:1,
+        song:"Barbaad",
+        url:"public/songs/Barbaad (PenduJatt.Com.Se).mp3",
+        image:"public/images/dhun.webp",
+        duration:"5:34",
+    },
+    {
+        id:2,
+        song:"Zamana Lage",
+        url:"public/songs/Zamaana Lage (PenduJatt.Com.Se).mp3",
+        image:"public/images/zamaana-lage-from-metro-in-dino-pritam.webp",
+        duration:"2:44",
+    },
+     {
+        id:3,
+        song:"Winning Speech",
+        url:"public/songs/Winning Speech - Karan Aujla.mp3",
+        image:"public/images/winning-speech-karan-aujla.webp",
+        duration:"3:39",
+    }, 
+]
