@@ -9,15 +9,15 @@ html , body{
     width: 100%;
 }
 main{
-    background-color: rgb(44, 9, 2);
+    background-color: white;
 }
 .right{
     padding: 20px 45px;
-    background-color: rgb(44, 9, 2);
+    background-color: rgb(0, 0, 0);
 }
 .left{
      padding: 20px 30px;
-     background-color: rgb(44, 9, 2);
+     background-color:black;
 }
 .left h1{
     margin-bottom: 30px;
@@ -26,16 +26,17 @@ main{
     padding: 10px;
     border: 3px solid black;
 }
-.player .play{
+.player .play,.player .backward,.player .forward{
     background-color: white;
     color: black;
 }
 .song{
     padding: 10px;
     margin-bottom: 10px;
-    background-color: crimson;
+    background-color: white;
 }
 .songContainer{
 padding: 10px;
-background-color:rgb(31, 7, 1);
+background-color:black;
+    border-radius: 10px;
 }
